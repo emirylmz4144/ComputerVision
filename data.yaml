@@ -1,0 +1,13 @@
+train: C:/Users/MONSTER/Desktop/YoloV8/data/train/images
+val: C:/Users/MONSTER/Desktop/YoloV8/data/valid/images
+test: C:/Users/MONSTER/Desktop/YoloV8/data/test/images
+
+nc: 15
+names: ['Yeşil Işık', 'Kırmızı Işık', 'Hız limiti 10', 'Hız limiti 100', 'Hız limiti 110', 'Hız limiti 120', 'Hız limiti 20', 'Hız limiti 30', 'Hız limiti 40', 'Hız limiti 50', 'Hız limiti 60', 'Hız limiti 70', 'Hız limiti 80', 'Hız limiti 90', 'Dur']
+
+roboflow:
+  workspace: selfdriving-car-qtywx
+  project: self-driving-cars-lfjou
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/selfdriving-car-qtywx/self-driving-cars-lfjou/dataset/6
